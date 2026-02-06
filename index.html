@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Vikul Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <h2>Vikul</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero" id="home">
+
+    <div class="profile-wrap">
+      <img src="me.jpeg" class="profile-img">
+    </div>
+
+    <h1>Hi, I'm <span>Vikul</span></h1>
+
+    <h3>I am a <span id="typing"></span></h3>
+
+    <button>Download CV</button>
+    <div class="socials">
+    <a href="https://github.com/VikulChoudhary" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/vikul-choudhary-09376a328/" target="_blank">LinkedIn</a>
+</div>
+
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi, I’m Vikul — a Computer Science student who loves building things with code and solving real-world problems.
+      I’m currently focused on learning Data Structures & Algorithms in C++, along with web development and Python.
+
+      I enjoy turning ideas into clean, functional projects and continuously improving my skills through hands-on
+      practice.
+      From debugging tricky programs to designing responsive websites, I like understanding how things work from the
+      ground up.
+
+      Right now, I’m working on strengthening my core CS fundamentals while building personal projects to grow as a
+      developer.
+      My goal is to become a skilled software engineer who creates meaningful and impactful applications.
+
+      When I’m not coding, I explore new technologies, improve my problem-solving skills, and push myself to learn
+      something new every day.
+    </p>
+
+  </section>
+
+  <!-- SKILLS -->
+
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+      <p>C++</p>
+      <div class="bar"><span style="width:80%"></span></div>
+    </div>
+
+    <div class="skill">
+      <p>HTML / CSS</p>
+      <div class="bar"><span style="width:85%"></span></div>
+    </div>
+
+    <div class="skill">
+      <p>Python</p>
+      <div class="bar"><span style="width:70%"></span></div>
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive portfolio.</p>
+      </div>
+
+      <div class="card">
+        <h3>DSA Practice</h3>
+        <p>Problem solving using C++.</p>
+      </div>
+
+      <div class="card">
+        <h3>Python Automation</h3>
+        <p>Small automation scripts.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: vikul2428cs894@kiet.edu</p>
+  </section>
+
+  <footer>
+    © 2026 Vikul
+  </footer>
+
+  <script>
+    const text = ["Developer", "Student", "Programmer"];
+    let count = 0;
+    let index = 0;
+    let current = "";
+    let letter = "";
+
+    (function type() {
+      if (count === text.length) {
+        count = 0;
+      }
+      current = text[count];
+      letter = current.slice(0, ++index);
+
+      document.getElementById("typing").textContent = letter;
+
+      if (letter.length === current.length) {
+        count++;
+        index = 0;
+        setTimeout(type, 1000);
+      }
+      else {
+        setTimeout(type, 150);
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
